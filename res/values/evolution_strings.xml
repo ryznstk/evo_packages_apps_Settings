@@ -442,4 +442,37 @@
     <string name="lockscreen_display_timeout_5m">5 minutes</string>
     <string name="lockscreen_display_timeout_10m">10 minutes</string>
     <string name="lockscreen_display_timeout_30m">30 minutes</string>
+
+     <!-- PowerInsight Settings -->
+    <string name="power_insight_settings_tab">Settings</string>
+    <string name="power_insight_master_toggle">Enable Power Insight</string>
+    <string name="power_insight_master_toggle_summary">Monitor battery usage and health in background</string>
+    <string name="power_insight_notif_toggle">Persistent Notification</string>
+    <string name="power_insight_notif_toggle_summary">Show detailed battery monitoring in notification panel</string>
+    <string name="power_insight_auto_reset_level_title">Auto Reset Threshold</string>
+    <string name="power_insight_auto_reset_level_summary">Automatically reset statistics when battery level reaches a specific percentage</string>
+    <string name="power_insight_auto_reset_level_percent">Reset Percentage</string>
+    <string name="power_insight_reset_plugged">Reset on plugged in</string>
+    <string name="power_insight_reset_plugged_summary">Reset stats when charger is connected</string>
+    <string name="power_insight_reset_reboot">Reset on reboot</string>
+    <string name="power_insight_reset_reboot_summary">Reset stats after system restart</string>
+    <string name="power_insight_manual_reset">Reset Statistics</string>
+    <string name="power_insight_manual_reset_summary">Clear all current battery monitoring data</string>
+    <string name="power_insight_notif_interval">Update Interval</string>
+    <string name="power_insight_notif_interval_summary">Refresh data every %1$d seconds</string>
+    <string name="power_insight_interval_5s">5 seconds</string>
+    <string name="power_insight_interval_10s">10 seconds</string>
+    <string name="power_insight_interval_15s">15 seconds</string>
+    <string name="power_insight_interval_30s">30 seconds</string>
+    <string name="power_insight_interval_60s">60 seconds</string>
+    <string name="power_insight_notif_icon">Notification Icon Style</string>
+    <string name="power_insight_icon_battery">Battery Icon</string>
+    <string name="power_insight_icon_percent">Percentage Only</string>
+    <string name="power_insight_icon_circle_percent">Circle Percentage</string>
+    <string name="power_insight_icon_temp">Temperature</string>
+    <string name="power_insight_icon_percent_temp">Percentage &amp; Temp</string>
+    <string name="power_insight_icon_current">Current (mA)</string>
+    <string name="power_insight_icon_voltage">Voltage</string>
+    <string name="power_insight_icon_power">Power (Watts)</string>
+    <string name="power_insight_no_data">No data available yet</string>
 </resources>
